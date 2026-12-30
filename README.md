@@ -34,23 +34,23 @@ StudyAI is an AI-powered student assistant chatbot built using Django and Google
 
 ### 1. Login Page
 
-![Login Page](screenshots/login.png)
+![Login Page](screenshot/login.png)
 
 ### 2. Signup Page
 
-![Signup Page](screenshots/signup.png)
+![Signup Page](screenshot/signup.png)
 
 ### 3. Main Dashboard
 
-![StudyAI Dashboard](screenshots/dashboard.png)
+![StudyAI Dashboard](screenshot/chat%20interface.png)
 
 ### 4. Chat History
 
-![Chat History](screenshots/chat-history.png)
+![Chat History](screenshot/chat%20history.png)
 
 ### 5. Mobile Responsive View
 
-![Mobile View](screenshots/mobile-view.png)
+![Mobile View](screenshot/mobile%20view.png)
 
 ## Project Structure
 
@@ -79,7 +79,7 @@ AI_Student_Assistant/
 ├── screenshot/
 │   ├── login.png
 │   ├── signup.png
-│   ├── chat interface.png 
+│   ├── chat interface.png
 │   ├── chat history.png
 │   └── mobile view.png
 │
