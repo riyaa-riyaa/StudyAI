@@ -30,6 +30,28 @@ StudyAI is an AI-powered student assistant chatbot built using Django and Google
 - DOMPurify
 - jsPDF
 
+## Project Screenshots
+
+### 1. Login Page
+
+![Login Page](screenshots/login.png)
+
+### 2. Signup Page
+
+![Signup Page](screenshots/signup.png)
+
+### 3. Main Dashboard
+
+![StudyAI Dashboard](screenshots/dashboard.png)
+
+### 4. Chat History
+
+![Chat History](screenshots/chat-history.png)
+
+### 5. Mobile Responsive View
+
+![Mobile View](screenshots/mobile-view.png)
+
 ## Project Structure
 
 ```text
@@ -53,6 +75,13 @@ AI_Student_Assistant/
 ├── config/
 │   ├── settings.py
 │   └── urls.py
+│
+├── screenshots/
+│   ├── login.png
+│   ├── signup.png
+│   ├── chat interface.png 
+│   ├── chat history.png
+│   └── mobile view.png
 │
 ├── .gitignore
 ├── manage.py
@@ -128,7 +157,7 @@ http://127.0.0.1:8000/
 
 **Riya**
 
-GitHub: https://github.com/riyaa-riyaa
+GitHub: [https://github.com/riyaa-riyaa](https://github.com/riyaa-riyaa)
 
 ---
 
