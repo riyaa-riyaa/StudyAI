@@ -76,7 +76,7 @@ AI_Student_Assistant/
 │   ├── settings.py
 │   └── urls.py
 │
-├── screenshots/
+├── screenshot/
 │   ├── login.png
 │   ├── signup.png
 │   ├── chat interface.png 
