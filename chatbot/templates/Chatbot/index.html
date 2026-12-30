@@ -1,0 +1,183 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Student Assistant - StudyAI</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="{% static 'chatbot/style.css' %}">
+
+    <!-- Highlight.js CSS Theme -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/styles/github-dark.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+    <!-- Logo / Project Name -->
+    <h2>StudyAI</h2>
+
+    <!-- New Chat Button -->
+    <button id="newChatBtn">
+        + New Chat
+    </button>
+
+    <!-- Recent Chats Heading -->
+    <h3 class="history-heading">Recent Chats</h3>
+
+    <!-- Chat Search Box -->
+    <div class="chat-search-container">
+
+        <span class="search-icon">🔍</span>
+
+        <input
+            type="text"
+            id="chatSearch"
+            placeholder="Search your chats..."
+            autocomplete="off"
+        >
+
+    </div>
+
+    <!-- Chat History -->
+    <div id="historyList" class="history-list">
+
+        <p class="history-empty">
+            No conversations yet
+        </p>
+
+    </div>
+
+    <!-- Sidebar Bottom -->
+    <div class="sidebar-bottom">
+
+        <!-- User Information -->
+        <div class="user-info">
+
+            <div class="user-avatar">
+                {{ request.user.username|first|upper }}
+            </div>
+
+            <span>
+                {{ request.user.username }}
+            </span>
+
+        </div>
+
+        <!-- Logout Button -->
+        <form method="POST" action="{% url 'logout' %}">
+
+            {% csrf_token %}
+
+            <button type="submit" class="logout-btn">
+                Logout
+            </button>
+
+        </form>
+
+    </div>
+
+</aside>
+<!-- MOBILE SIDEBAR MENU BUTTON -->
+<button id="mobileMenuBtn" class="mobile-menu-btn">
+    ☰
+</button>
+
+<!-- SIDEBAR OVERLAY -->
+<div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="main-header">
+
+            <div class="header-info">
+                <h2>AI Student Assistant</h2>
+                <p>Ask anything about your studies and programming.</p>
+            </div>
+
+
+            <div class="export-dropdown">
+                <button id="exportDropdownBtn" class="export-main-btn">Export Chat<span>↓</span></button>
+                <div id="exportMenu" class="export-menu">
+                    <button type="button" id="exportPdfBtn">📄 Save as PDF</button>
+                    <button type="button" id="exportChatBtn">📝 Save as Text</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- CHAT AREA -->
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome" id="welcome">
+
+                <h1>How can I help you today?</h1>
+
+                <p>Ask questions and learn something new.</p>
+
+                <div class="suggestions">
+
+                    <button class="suggestion">Explain Python basics</button>
+
+                    <button class="suggestion">What is Machine Learning?</button>
+
+                    <button class="suggestion">Prepare me for an interview</button>
+
+                    <button class="suggestion">Explain HTML and CSS</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INPUT AREA -->
+        <div class="input-area">
+
+            <textarea
+                id="userInput"
+                placeholder="Ask your question here..."
+                rows="2"
+            ></textarea>
+
+            <button id="sendBtn">Send</button>
+
+        </div>
+
+        <p class="footer-text">
+            StudyAI can make mistakes. Verify important information.
+        </p>
+
+    </main>
+
+</div>
+
+<!-- MARKDOWN LIBRARY -->
+<script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
+
+<!-- SYNTAX HIGHLIGHTING LIBRARY -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/highlight.min.js"></script>
+
+<!-- HTML SANITIZER -->
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.5.2/dist/purify.min.js"></script>
+
+<!-- CUSTOM JAVASCRIPT -->
+<script src="{% static 'chatbot/script.js' %}"></script>
+
+<!-- PDF GENERATION LIBRARY -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js"></script>
+
+</body>
+</html>
